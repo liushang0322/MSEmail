@@ -1,0 +1,20 @@
+{
+  "_note": "Web UI now accepts one account per line directly: email----password----clientId----refreshToken. This JSON file is optional for CLI/backward compatibility.",
+  "accounts": [
+    {
+      "email": "your-account@hotmail.com",
+      "clientId": "paste-oauth-client-id-here",
+      "refreshToken": "paste-refresh-token-here",
+      "enabled": true
+    },
+    {
+      "email": "your-account@outlook.com",
+      "clientId": "paste-oauth-client-id-here",
+      "refreshToken": "paste-refresh-token-here",
+      "aliases": [
+        "your-account+tag@outlook.com"
+      ],
+      "enabled": true
+    }
+  ]
+}

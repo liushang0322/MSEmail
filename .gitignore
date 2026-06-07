@@ -1,0 +1,5 @@
+accounts.json
+codes.jsonl
+*.tmp
+__pycache__/
+*.pyc
